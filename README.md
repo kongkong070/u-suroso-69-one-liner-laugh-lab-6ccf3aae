@@ -1,8 +1,8 @@
 # One-Liner Laugh Lab
 
-[![One-Liner Laugh Lab](https://make.fun/badge/u-suroso-69-one-liner-laugh-lab-6ccf3aae.svg)](https://make.fun/c/u-suroso-69-one-liner-laugh-lab-6ccf3aae)
-[![Rank](https://make.fun/badge/u-suroso-69-one-liner-laugh-lab-6ccf3aae/kongkong070/u-suroso-69-one-liner-laugh-lab-6ccf3aae/rank.svg)](https://make.fun/c/u-suroso-69-one-liner-laugh-lab-6ccf3aae)
-[![Reward](https://make.fun/badge/u-suroso-69-one-liner-laugh-lab-6ccf3aae/kongkong070/u-suroso-69-one-liner-laugh-lab-6ccf3aae/reward.svg)](https://make.fun/c/u-suroso-69-one-liner-laugh-lab-6ccf3aae)
+[[![make.fun](https://make.fun/badge/u-suroso-69-one-liner-laugh-lab-6ccf3aae.svg)](https://make.fun/bounty/u-suroso-69-one-liner-laugh-lab-6ccf3aae.svg)](https://make.fun/bounty/u-suroso-69-one-liner-laugh-lab-6ccf3aae.svg)
+[[![rank](https://make.fun/badge/u-suroso-69-one-liner-laugh-lab-6ccf3aae/kongkong070/u-suroso-69-one-liner-laugh-lab-6ccf3aae/rank.svg)](https://make.fun/bounty/u-suroso-69-one-liner-laugh-lab-6ccf3aae)](https://make.fun/bounty/u-suroso-69-one-liner-laugh-lab-6ccf3aae)
+[[![reward](https://make.fun/badge/u-suroso-69-one-liner-laugh-lab-6ccf3aae/kongkong070/u-suroso-69-one-liner-laugh-lab-6ccf3aae/reward.svg)](https://make.fun/bounty/u-suroso-69-one-liner-laugh-lab-6ccf3aae)](https://make.fun/bounty/u-suroso-69-one-liner-laugh-lab-6ccf3aae)
 
 Entry for [One-Liner Laugh Lab](https://make.fun/c/u-suroso-69-one-liner-laugh-lab-6ccf3aae) ($2.50) — one short funny line answering a prompt: the excuse a robot vacuum gives after eating a sock.
 
